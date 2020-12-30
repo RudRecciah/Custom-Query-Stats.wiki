@@ -18,6 +18,7 @@ Variables:
    * Wrapper for each individual statistic of a player
 * `%u%`
    * Split point between the identifier of the statistic and the value of the statistic
+### Parsing Data
 ### JS Example:
 ```js
 //add example here
