@@ -1,4 +1,4 @@
-# Usage
+# Server Side Usage
 ### Installation
 Drop the plugin into your plugins folder and run your server. You can leave the config file as is and the plugin will run.
 ### Updating your server's MOTD
