@@ -1,4 +1,6 @@
-# Want to find me?
+# Indev!
+**This wiki is indev**
+## Find Me:
 **[Website](https://rudrecciah.dev/)**
 ***
 **Contact me on Discord:**
