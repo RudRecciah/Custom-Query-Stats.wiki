@@ -1,7 +1,0 @@
-# Plugin Limitations
-### MOTD Limit
-Due to limitations with the Minecraft protocol, MOTDs have a limit that can be hit pretty easily using this plugin depending on the amount of statistics and value of those statistics. Once this limit is hit the plugin will stop logging stats. To deal with this, you can disable individual stats in the config to run out of space less quickly. 
-### Player MIN/MAX
-On the high end, with one stat at a value between 0 and 9 logged, this plugin can store the stats of about 750 unique players. On the low end, with all stats at a value of -2,147,483,647 each logged, this plugin can store the stats of about 24 players.
-### Advanced Workarounds (take this into consideration if you want to modify the plugin to increase the limit)
-The Minecraft protocol limits strings to 32767 bytes each. Since this limit is _per string_, you can, in theory, replace as many strings as you want with logs to have a higher data limit. To take full advantage of this, you can replace the image, ping, and playercount data with logs. To make this invisible to players, you would need to check which IP is trying to query and only send the logs to the IPs of the servers you use to query.
