@@ -1,0 +1,2 @@
+# Editing this plugin
+You are free to edit the plugin to fit your needs. Specifically, for people using ServerlistMOTD X, there is an unused class that can load in ServerlistMOTD X's config using the `setup()`, `get()`, and `save()` methods on the `CustomConfig` class. You can obviously change the class to load other configurations, but it's written for ServerlistMOTD X's config currently.
