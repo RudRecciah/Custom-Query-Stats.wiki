@@ -2,7 +2,7 @@
 ### Receiving data
 Query your server to receive data. If you don't have a way to do this already, I'd recommend using [this API](https://api.mcsrvstat.us/). From there, your application needs to be able to parse and read the data.
 ### Parsing Data
-Data is wrapped and split with `%variables%`. This was built with methods like `split()` in mind, so to collect the data I'd recommend splitting a string of the MOTD.
+Data is wrapped and split with `%variables%`. This was built with functions and methods like `split()` in mind, so to collect the data I'd recommend splitting a string of the MOTD.
 
 Variables:
 * `%q%`
