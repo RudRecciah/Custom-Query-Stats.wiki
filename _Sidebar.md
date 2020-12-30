@@ -1,5 +1,5 @@
 # Custom Query Stats Wiki
-### Navigation
+### For Users
 * [Home](https://github.com/RudRecciah/Custom-Query-Stats/wiki/)
    * [What is Custom Query Stats?](https://github.com/RudRecciah/Custom-Query-Stats/wiki#what-is-custom-query-stats)
    * [Why use Custom Query Stats?](https://github.com/RudRecciah/Custom-Query-Stats/wiki#why-use-custom-query-stats)
@@ -17,6 +17,11 @@
    * [Parsing Data](https://github.com/RudRecciah/Custom-Query-Stats/wiki/Client-Side-Usage#parsing-data)
    * [Reading Data](https://github.com/RudRecciah/Custom-Query-Stats/wiki/Client-Side-Usage#reading-data)
    * [JS Example](https://github.com/RudRecciah/Custom-Query-Stats/wiki/Client-Side-Usage#js-example-requiers-jquery)
-* For Developers
-   * [Advanced Data Limit Workarounds](https://github.com/RudRecciah/Custom-Query-Stats/wiki/Advanced-Workarounds#advanced-workarounds)
-   * [Editing this plugin](https://github.com/RudRecciah/Custom-Query-Stats/wiki/Editing-this-plugin)
+### For Developers
+* [Advanced Data Limit Workarounds](https://github.com/RudRecciah/Custom-Query-Stats/wiki/Advanced-Workarounds#advanced-workarounds)
+* [Editing this plugin](https://github.com/RudRecciah/Custom-Query-Stats/wiki/Editing-this-plugin)
+### For Satisfaction Of My Crippling Self-Advertising Addiction
+* [Website](https://rudrecciah.dev/)
+* Contact me on Discord:
+   * @RudRecciah#5681
+   * @246080207704817664
