@@ -140,7 +140,7 @@ After parsing the data, you should be left with a **time and date that correspon
         * TRADED_WITH_VILLAGER
    * `57`
         * WALK_ONE_CM
-### JS Example:
+### JS Example (using jQuery):
 ```js
 //add example here
 ```
