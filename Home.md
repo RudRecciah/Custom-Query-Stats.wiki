@@ -8,4 +8,4 @@ Any server running Spigot 1.16.x will support Custom Query Stats. Advanced users
 ### How to use Custom Query Stats?
 Read [this guide](https://github.com/RudRecciah/Custom-Query-Stats/wiki/usage).
 ### What are the limitations of Custom Query Stats?
-Due to Minecraft's protocol, Custom Query Stats can only send a maximum of statistics from 761 players and a minimum of statistics from 25 players depending on the amount of statistics logged and their values. While there are some [advanced workarounds](https://github.com/RudRecciah/Custom-Query-Stats/wiki/advanced-workarounds) to this issue, they require code modifications.
+Due to Minecraft's protocol, Custom Query Stats can only send a maximum of statistics from 761 players and a minimum of statistics from 25 players depending on the amount of statistics logged and their values. A server owner can deal with this by logging less statistics. If that's not enough, there are some [advanced workarounds](https://github.com/RudRecciah/Custom-Query-Stats/wiki/advanced-workarounds) to this issue, they require code modifications.
