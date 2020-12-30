@@ -146,7 +146,7 @@ var dataObj = {};
 getStats();
 
 function getStats() {
-    //queries server using mc server stats api
+    //queries server using mc server status api
     $.getJSON('https://api.mcsrvstat.us/2/freebird.endcraft.org', function(query) {
         //parses data
         parseData(query);
@@ -154,7 +154,7 @@ function getStats() {
 }
 
 function parseData(workingQuery) {
-    //gets motd from output (in this case, mc server status outputs as a JSON)
+    //gets motd from output (in this case, mc server status outputs as JSON)
     var motd = workingQuery.motd.clean;
     //gets data from motd (plugin adds data on a line 2 lines down from the last line of the motd, in my case the 4th line)
     var data = motd[3];
