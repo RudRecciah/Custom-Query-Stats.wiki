@@ -141,6 +141,7 @@ After parsing the data, you should be left with a **time and date that correspon
    * `57`
         * WALK_ONE_CM
 ### JS Example (requiers jQuery):
+Using this example in your code, you would use the Object `dataToHande` inside the `handleData()` function to use the data. The Object would store the name of a player in the name of a parameter and statistics of said player in the value of said parameter. You can find a working example of an application of this script [here](https://rudrecciah.dev/freebirdsmp/), where it's used to show an overview of every player who has joined the server.
 ```js
 var dataObj = {};
 getStats();
@@ -214,7 +215,7 @@ function processData(playeritem, playerindex) {
     delete dataObj.undefined;
 }
 
-function handleData() {
+function handleData(dataToHandle) {
     //handle data here
 }
 ```
