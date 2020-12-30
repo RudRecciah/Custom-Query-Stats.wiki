@@ -1,7 +1,7 @@
 # Client Side Usage
 ### Receiving data
 Query your server to receive data. If you don't have a way to do this already, I'd recommend using [this API](https://api.mcsrvstat.us/).
-### Collecting Data
+### Parsing Data
 Data is wrapped and split with `%variables%`. This was built with methods like `split()` in mind, so to collect the data I'd recommend splitting a string of the MOTD.
 Variables:
 * `%q%`
@@ -18,7 +18,7 @@ Variables:
    * Wrapper for each individual statistic of a player
 * `%u%`
    * Split point between the identifier of the statistic and the value of the statistic
-### Parsing Data
+### Reading Data
 ### JS Example:
 ```js
 //add example here
