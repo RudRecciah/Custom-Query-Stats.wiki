@@ -21,7 +21,7 @@ Variables:
 ### Reading Data
 After parsing the data, you should be left with a **time and date that corresponds to when the stats were updated**, a **list of player names**, and **numbers that correspond to each player's stats**. While reading the time, date, and names are simple tasks, stats are a bit tricky and need a guide:
 * Statistics are made up of two numbers, the first being an identifier and second being the value of the statistic.
-* Check [this list](https://github.com/RudRecciah/Custom-Query-Stats/wiki/server-side-usage#config) for descriptions of each statistic.
+* Check [this list](https://github.com/RudRecciah/Custom-Query-Stats/wiki/server-side-usage#using-the-config-file) for descriptions of each statistic.
 * Identifiers:
    * `0`
         * ANIMALS_BRED
