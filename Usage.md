@@ -4,7 +4,7 @@ Drop the plugin into your plugins folder and run your server. You can leave the 
 ### Updating your server's MOTD
 Your server's MOTD will update every 30 minutes, replacing the statistics stored in the MOTD.
 ### Dealing with data limits
-Due to Minecraft's protocol, Custom Query Stats can't send statistics that take up about 33 kilobytes or more. Once you pass this limit, the plugin will stop logging statistics. If you hit this limit, you can deal with it by disabling specific stats to log in the config.
+Due to Minecraft's protocol, Custom Query Stats can't send statistics that take up about 33 kilobytes or more. Once you hit this limit, the plugin will stop logging statistics. If you hit this limit, you can deal with it by disabling specific stats to log in the config.
 ### Using the config file
 Custom Query Stats' config includes settings for updating MOTDs and logging. Check the following list for more details on specific options.
 1. `interval`
