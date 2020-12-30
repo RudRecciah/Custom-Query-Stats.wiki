@@ -140,7 +140,81 @@ After parsing the data, you should be left with a **time and date that correspon
         * TRADED_WITH_VILLAGER
    * `57`
         * WALK_ONE_CM
-### JS Example (using jQuery):
+### JS Example (requiers jQuery):
 ```js
-//add example here
+var dataObj = {};
+getStats();
+
+function getStats() {
+    //queries server using mc server stats api
+    $.getJSON('https://api.mcsrvstat.us/2/freebird.endcraft.org', function(query) {
+        //parses data
+        parseData(query);
+    });
+}
+
+function parseData(workingQuery) {
+    //gets motd from output (in this case, mc server status outputs as a JSON)
+    var motd = workingQuery.motd.clean;
+    //gets data from motd (plugin adds data on a line 2 lines down from the last line of the motd, in my case the 4th line)
+    var data = motd[3];
+
+    //removes motd wrapper and gets time/stats from motd
+    var dataSplit = data.split("%q%");
+    var infoSplit = dataSplit[1].split("%w%");
+    var date = infoSplit[0];
+    var stats = infoSplit[1];
+
+    //removes stats wrapper and gets each player's stats
+    var statsSplit = stats.split("%e%");
+    var playerName = statsSplit[0];
+    var playerSplit = statsSplit[1].split("%r%");
+
+    //processes data 
+    playerSplit.forEach(processData);
+
+    //handles data after processing
+    handleData(dataObj);
+}
+
+function processData(playeritem, playerindex) {
+
+    //because stats are wrapped, there's 2 variables between each stat which means every other item in the array will be blank, so items that are blank are filtered out
+    if(playeritem.length > 0) {
+
+        //splits playerdata into name/statistics, creates array to store translated data inside of
+        var itemSplit = playeritem.split("%t%");
+        var itemName = itemSplit[0];
+        var statObjArr = [];
+        var itemStats = itemSplit[1];
+
+        //splits statistics into each specific individual statistic and filters out blank items in the array for the same reason as above, then processes the individual statistics
+        var itemStatsSplit = itemStats.split("%y%");
+        itemStatsSplit.forEach(element => {
+            if(element.length > 0) {
+
+            //splits statistics into identifier/value
+            var elementSplit = element.split("%u%");
+            var statKey = elementSplit[0];
+            var statValue = elementSplit[1];
+
+            //stores raw statistic data in an object, translating it
+            var statObjArrObj = {key:statKey, statValue:statValue}
+
+            //stores object in array containing all translated statistics
+            statObjArr.push(statObjArrObj);
+            }
+        });
+    }
+
+    //stores name of player and translated value array in an object (this is the object to use when handling and using the data)
+    dataObj[itemName] = statObjArr;
+
+    //removes any undefined properties in the object
+    delete dataObj.undefined;
+}
+
+function handleData() {
+    //handle data here
+}
 ```
