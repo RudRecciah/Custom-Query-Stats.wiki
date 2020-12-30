@@ -1,5 +1,5 @@
 # Want to find me?
-[Site](https://rudrecciah.dev/)
+**[Website](https://rudrecciah.dev/)**
 ***
 **Contact me on Discord:**
 * @RudRecciah#5681
