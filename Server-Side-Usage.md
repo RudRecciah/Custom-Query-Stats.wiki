@@ -4,7 +4,7 @@ Drop the plugin into your plugins folder and run your server. You can leave the 
 ### Sending Data
 Custom Query Stats' data is automatically sent inside your MOTD when queried.
 ### Updating Data
-Custom Query Stats' data will update every 30 minutes.
+Custom Query Stats' data will update automatically depending on the value of the `interval` config option. By default, it will update every 30 minutes.
 ### Dealing with data limits
 Due to Minecraft's protocol, Custom Query Stats can't send statistics that take up about 33 kilobytes or more. Once you hit this limit, the plugin will stop logging statistics. If you hit this limit, you can deal with it by disabling specific stats to log in the config.
 ### Using the config file
