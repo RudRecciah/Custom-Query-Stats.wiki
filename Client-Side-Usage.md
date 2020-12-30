@@ -147,13 +147,15 @@ var dataObj = {};
 getStats();
 
 function getStats() {
-    //queries server using mc server status api
+    //queries server using mc server status API
+    //you can find documentation on how to use the mc server status API at api.mcsrvstat.us
+    //if you're confused on how to use the API or have doubts with your own implementation, just replace freebird.endcraft.org with the ip/domain of your server
     $.getJSON('https://api.mcsrvstat.us/2/freebird.endcraft.org', function(query) {
         //parses data
         parseData(query);
     });
 }
-
+//getting to Custom Query Stats' information will be different depending on how you query your server, so if you're not using the API used in this example you'll probably need to rewrite the first few lines of this function
 function parseData(workingQuery) {
     //gets motd from output (in this case, mc server status outputs as JSON)
     var motd = workingQuery.motd.clean;
