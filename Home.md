@@ -1,2 +1,11 @@
-# Welcome to the Custom-Query-Stats wiki!
-Custom Query Stats adds player statistics to a hidden line of your server's MOTD to allow you to get statistics from simply querying your server.
+# Welcome to the Custom Query Stats wiki!
+### What is Custom Query Stats?
+Custom Query Stats is a plugin that stores player statistics in your server's MOTD. These stats are hidden from players but visible to query scripts.
+### Why use Custom Query Stats?
+Custom Query Stats' purpose is to allow owners of relatively small servers to send player statistics to other applications by querying their server. The main advantage of Custom Query Stats is it's simplicity. While other plugins require maintenance of databases or webservers, a server owner doesn't need to maintain anything but the server jar itself using this plugin.
+### What supports Custom Query Stats?
+Any server running Spigot 1.16.x will support Custom Query Stats. Advanced users can run this on other versions by changing the API version of Custom Query Stats. If you do this, keep in mind versions other than 1.16.x were not tested and are not officially supported.
+### How to use Custom Query Stats?
+Read [this guide](https://github.com/RudRecciah/Custom-Query-Stats/wiki/usage).
+### What are the limitations of Custom Query Stats?
+Due to Minecraft's protocol, Custom Query Stats can only send a maximum of statistics from 761 players and a minimum of statistics from 25 players depending on the amount of statistics logged and their values. While there are some [advanced workarounds](https://github.com/RudRecciah/Custom-Query-Stats/wiki/advanced-workarounds) to this issue, they require code modifications.
