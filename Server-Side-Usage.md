@@ -2,7 +2,7 @@
 ### Installation
 Drop the plugin into your plugins folder and run your server. You can leave the config file as is and the plugin will run.
 ### Sending Data
-Custom Query Stats' data is sent inside your MOTD when queried.
+Custom Query Stats' data is automatically sent inside your MOTD when queried.
 ### Updating Data
 Custom Query Stats' data will update every 30 minutes, replacing the statistics stored in the MOTD with new ones.
 ### Dealing with data limits
