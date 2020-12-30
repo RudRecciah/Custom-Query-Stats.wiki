@@ -3,6 +3,7 @@
 Query your server to receive data. If you don't have a way to do this already, I'd recommend using [this API](https://api.mcsrvstat.us/).
 ### Parsing Data
 Data is wrapped and split with `%variables%`. This was built with methods like `split()` in mind, so to collect the data I'd recommend splitting a string of the MOTD.
+
 Variables:
 * `%q%`
    * Main wrapper for all of Custom Query Stats' data
