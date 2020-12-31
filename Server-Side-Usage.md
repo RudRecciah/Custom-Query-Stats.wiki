@@ -1,6 +1,6 @@
 # Server Side Usage
 ### Installation
-Drop the plugin into your plugins folder and run your server. You can leave the config file as is and the plugin will run.
+Remove any instances of `%q%`, `%w%`, `%e%`, `%r%`, `%t%`, `%y%`, and `%u%` from your MOTD. Custom Query Stats uses these sets of characters and having them in your MOTD could cause bugs. From there, simply drop the plugin into your plugins folder and run your server. You can leave the config file as is and the plugin will run.
 ### Sending Data
 Custom Query Stats' data is automatically sent inside your MOTD when queried.
 ### Updating Data
