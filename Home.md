@@ -9,5 +9,3 @@ Any server running Spigot 1.16.x will support Custom Query Stats. Advanced users
 Read [this guide](https://github.com/RudRecciah/Custom-Query-Stats/wiki/server-side-usage) for server-side/sending data usage, and [this guide](https://github.com/RudRecciah/Custom-Query-Stats/wiki/client-side-usage) for client-side/receiving data usage.
 ### What are the limitations of Custom Query Stats?
 Due to Minecraft's protocol, Custom Query Stats can only send a maximum of statistics from 761 players and a minimum of statistics from 25 players depending on the amount of statistics logged and their values. A server owner can deal with this by logging less statistics. If that's not enough, there are some [advanced workarounds](https://github.com/RudRecciah/Custom-Query-Stats/wiki/advanced-workarounds) to this issue but they require code modifications.
-### Can I see an example?
-You can see an example of this plugin in work at [my website for my current server](https://rudrecciah.dev/freebirdsmp/). It's a small invite-only server, so it's perfect for the use case of this plugin! Custom Query Stats is used to display an overview of each player that has ever played on the server.
