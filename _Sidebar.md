@@ -21,8 +21,3 @@
 ### For Developers
 * [Advanced Data Limit Workarounds](https://github.com/RudRecciah/Custom-Query-Stats/wiki/Advanced-Workarounds#advanced-workarounds)
 * [Editing this plugin](https://github.com/RudRecciah/Custom-Query-Stats/wiki/Editing-this-plugin)
-### For Satisfaction Of My Crippling Self-Advertisment Addiction
-* [Website](https://rudrecciah.dev/)
-* Contact me on Discord:
-   * @RudRecciah#5681
-   * @246080207704817664
